@@ -15,8 +15,8 @@ func get_body() -> String
 ```
 var  _fait_value: float
     get()
-var func increase(by: float)
-var func decrease(by: Float)
+func increase(by: float)
+func decrease(by: Float)
 ```
 
 ## Player ##
